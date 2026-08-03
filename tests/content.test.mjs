@@ -53,6 +53,33 @@ function routeExists(href) {
     return existsSync(join(docsRoot, `${normalized}.md`)) || existsSync(join(docsRoot, normalized, 'index.md'));
 }
 
+// 从 JPEG 的 SOF 段读取尺寸，避免依赖操作系统图像工具。
+function readJpegDimensions(buffer) {
+    const sofMarkers = new Set([0xc0, 0xc1, 0xc2, 0xc3, 0xc5, 0xc6, 0xc7, 0xc9, 0xca, 0xcb, 0xcd, 0xce, 0xcf]);
+    let offset = 2;
+
+    while (offset < buffer.length) {
+        while (offset < buffer.length && buffer[offset] !== 0xff) offset += 1;
+        while (offset < buffer.length && buffer[offset] === 0xff) offset += 1;
+
+        const marker = buffer[offset];
+        offset += 1;
+        if (marker === 0xd9 || marker === undefined) break;
+        if (marker === 0x01 || (marker >= 0xd0 && marker <= 0xd8)) continue;
+
+        const segmentLength = buffer.readUInt16BE(offset);
+        if (sofMarkers.has(marker)) {
+            return {
+                height: buffer.readUInt16BE(offset + 3),
+                width: buffer.readUInt16BE(offset + 5),
+            };
+        }
+        offset += segmentLength;
+    }
+
+    throw new Error('无法读取 JPEG 尺寸');
+}
+
 test('正文页面具有完整且有效的元数据', () => {
     assert.ok(files.length >= 24, `预计至少 24 个页面，实际 ${files.length} 个`);
 
@@ -114,7 +141,14 @@ test('截图引用完整且文件格式正确', () => {
 
             const imagePath = join(docsRoot, 'public', src.slice(1));
             assert.ok(existsSync(imagePath), `${label} 引用的截图不存在：${src}`);
-            assert.deepEqual([...readFileSync(imagePath).subarray(0, 3)], [0xff, 0xd8, 0xff], `${src} 不是 JPEG`);
+            const image = readFileSync(imagePath);
+            assert.deepEqual([...image.subarray(0, 3)], [0xff, 0xd8, 0xff], `${src} 不是 JPEG`);
+
+            const dimensions = readJpegDimensions(image);
+            assert.ok(
+                dimensions.width >= 1200 && dimensions.width <= 1280,
+                `${src} 宽度为 ${dimensions.width}px，不符合 1280px 视口截图标准`,
+            );
         }
     }
 

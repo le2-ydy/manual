@@ -18,7 +18,7 @@ manual:
 
 左侧导航显示一级工作区。进入后，页面标题下方会出现二级或三级栏目，例如“商品管理”下的“概览、商品库、订单履约、售后处理、库存”。
 
-<ManualFigure src="/screenshots/dashboard/headquarters.jpg" alt="总部经营总览及左侧工作区导航" caption="总部账号可以从左侧进入六个业务域，再在页面内切换相关栏目。" />
+<ManualFigure src="/screenshots/dashboard/headquarters.jpg" alt="总部经营总览页面" caption="总部账号可以从经营总览进入相关业务工作区，再在页面内切换栏目。" />
 
 ## 设置查询上下文
 
