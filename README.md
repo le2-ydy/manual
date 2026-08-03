@@ -1,0 +1,50 @@
+# 门店经营后台使用手册
+
+面向总部管理员和门店运营人员的任务导向使用手册。站点使用 VitePress 2，作为独立 Git 仓库维护。
+
+## 本地运行
+
+要求 Node.js 22.12 或更高版本。
+
+```bash
+npm ci
+npm run dev
+```
+
+开发地址默认是 `http://localhost:5174/`。
+
+## 检查与构建
+
+```bash
+npm run check
+```
+
+构建产物位于 `docs/.vitepress/dist/`。部署在子路径时通过 `MANUAL_BASE` 指定基础路径：
+
+```bash
+MANUAL_BASE=/manual/ npm run build
+```
+
+## 内容约定
+
+- `docs/`：手册正文，按业务域划分；
+- `docs/public/screenshots/`：来自本地演示环境的管理画面截图；
+- `manual.kind`：`overview`、`task` 或 `reference`；
+- `manual.roles`：`headquarters`、`store`；
+- 任务页必须提供权限、预计用时、操作结果和风险级别；
+- 截图必须通过 `ManualFigure` 引用，并填写替代文本和图注；
+- 不在正文或截图中放入真实顾客资料、密码、卡密、会话信息或生产地址。
+
+## 更新截图
+
+1. 使用本地演示数据库登录管理画面。
+2. 进入与任务对应的稳定页面，避免提交表单或改变业务状态。
+3. 以页面完整宽度采集 JPEG，覆盖同名文件。
+4. 运行 `npm run check`，再检查桌面和移动端页面。
+
+升级 VitePress 2 预发布版本时执行：
+
+```bash
+npm install --save-dev --save-exact vitepress@next
+npm run check
+```
