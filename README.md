@@ -25,6 +25,18 @@ npm run check
 MANUAL_BASE=/manual/ npm run build
 ```
 
+## 容器镜像
+
+生产镜像使用多阶段构建，并由 Nginx 提供静态页面：
+
+```bash
+docker build --target production -t zuyu-admin-manual .
+docker run --rm -p 8080:80 zuyu-admin-manual
+```
+
+根路径部署时不需要设置 `MANUAL_BASE`。正式环境的 Compose、域名和 Gateway 配置位于
+`deploy/` 仓库。
+
 ## 内容约定
 
 - `docs/`：手册正文，按业务域划分；
