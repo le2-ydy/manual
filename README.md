@@ -34,8 +34,9 @@ docker build --target production -t zuyu-admin-manual .
 docker run --rm -p 8080:80 zuyu-admin-manual
 ```
 
-根路径部署时不需要设置 `MANUAL_BASE`。正式环境的 Compose、域名和 Gateway 配置位于
-`deploy/` 仓库。
+根路径部署时保持 `MANUAL_BASE=/`，Manual 镜像不接收完整域名，也不在构建阶段写入域名。镜像由
+`.github/workflows/docker-buildx-registry.yml` 构建并推送多架构版本；工作流只负责构建和推送，
+域名与运行位置由外部部署系统提供。当前 Manual 固定部署在域名根路径。
 
 ## 内容约定
 
