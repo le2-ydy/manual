@@ -5,6 +5,7 @@ manual:
   kind: task
   roles: [headquarters, store]
   permissions: [bookings.read, bookings.manage, payments.manage]
+  entries: [daily-operations.bookings.today, daily-operations.bookings.all]
   duration: 3
   result: 预约和订单分别推进到正确状态，服务记录与收款结果可追溯。
   risk: caution
@@ -16,9 +17,9 @@ manual:
 
 ## 先判断预约类型
 
-<StateFlow :stages="['预付：待支付', '待到店', '已核销', '服务中', '已完成']" />
+<StateFlow label="预付预约履约流程" :stages="['预付：待支付', '待到店', '已核销', '服务中', '已完成']" />
 
-<StateFlow :stages="['后付：待到店', '服务中', '已完成']" />
+<StateFlow label="后付预约履约流程" :stages="['后付：待到店', '服务中', '已完成']" />
 
 预付预约需要先核销，后付预约从“待到店”直接开始服务。**支付状态与预约履约状态相互独立**，确认收款不会自动完成服务。
 

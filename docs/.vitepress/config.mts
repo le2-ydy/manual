@@ -32,6 +32,7 @@ export default defineConfig({
                     { text: '快速开始', link: '/getting-started/' },
                     { text: '岗位与权限', link: '/getting-started/roles' },
                     { text: '导航与查询', link: '/getting-started/navigation' },
+                    { text: '经营看板与统一待办', link: '/getting-started/dashboards' },
                 ],
             },
             {
@@ -51,8 +52,14 @@ export default defineConfig({
                 items: [
                     { text: '客户经营工作台', link: '/customer-operations/' },
                     { text: '会员查询与档案', link: '/customer-operations/members' },
+                    { text: '会员等级配置', link: '/customer-operations/member-levels' },
                     { text: '会员权益与资产', link: '/customer-operations/member-assets' },
+                    { text: '优惠券模板与发放', link: '/customer-operations/coupons' },
+                    { text: '会员卡包管理', link: '/customer-operations/card-packages' },
                     { text: '礼品卡管理', link: '/customer-operations/gift-cards' },
+                    { text: '项目礼卡', link: '/customer-operations/gift-cards/service-item' },
+                    { text: '电子礼卡', link: '/customer-operations/gift-cards/electronic' },
+                    { text: '实体礼卡', link: '/customer-operations/gift-cards/physical' },
                 ],
             },
             {
@@ -61,7 +68,10 @@ export default defineConfig({
                 items: [
                     { text: '商品与服务工作台', link: '/catalog/' },
                     { text: '服务项目配置', link: '/catalog/services' },
-                    { text: '商品、库存与履约', link: '/catalog/products' },
+                    { text: '商品目录配置', link: '/catalog/products' },
+                    { text: '商品库存管理', link: '/catalog/inventory' },
+                    { text: '商品订单履约', link: '/catalog/product-orders' },
+                    { text: '商品售后处理', link: '/catalog/after-sales' },
                 ],
             },
             {
@@ -70,6 +80,7 @@ export default defineConfig({
                 items: [
                     { text: '资金工作台', link: '/finance/' },
                     { text: '支付与退款', link: '/finance/refunds' },
+                    { text: '支付配置管理', link: '/finance/payment-configs' },
                     { text: '会员钱包', link: '/finance/wallets' },
                 ],
             },
@@ -79,6 +90,9 @@ export default defineConfig({
                 items: [
                     { text: '组织工作台', link: '/organization/' },
                     { text: '门店、人员与权限', link: '/organization/people-and-permissions' },
+                    { text: '门店资料与状态', link: '/organization/stores' },
+                    { text: '员工与技师管理', link: '/organization/people' },
+                    { text: '角色权限与日志', link: '/organization/roles-and-audit' },
                 ],
             },
             {

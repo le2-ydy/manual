@@ -5,6 +5,7 @@ manual:
   kind: task
   roles: [headquarters]
   permissions: [member-center.read, member-center.manage-profile]
+  entries: [customer-operations.members.member-list]
   duration: 3
   result: 定位到正确会员，资料变更记录在该会员档案下。
   risk: caution

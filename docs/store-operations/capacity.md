@@ -4,7 +4,8 @@ description: 登记门店资源不可用、创建人工占用并释放异常占�
 manual:
   kind: task
   roles: [headquarters, store]
-  permissions: [schedules.read, schedules.manage]
+  permissions: [schedules.read, schedules.write, schedules.manage]
+  entries: [daily-operations.scheduling.resource-capacity, daily-operations.scheduling.resource-capacity.resources, daily-operations.scheduling.resource-capacity.unavailable, daily-operations.scheduling.capacity-holds]
   duration: 4
   result: 可预约容量按真实资源状态更新，人工占用和释放原因可追踪。
   risk: critical
@@ -18,7 +19,7 @@ manual:
 
 ## 登记资源不可用
 
-1. 进入“排班管理 > 资源不可用”。
+1. 进入“日常运营 > 排班管理 > 资源容量 > 资源不可用”。
 2. 选择资源类型和具体资源，核对所属门店。
 3. 填写不可用开始、结束时间和原因。
 4. 选择“保存并立即生效”。
@@ -34,7 +35,7 @@ manual:
 
 人工占用适用于培训、内部使用或线下已承诺但尚不能建单的短期场景。
 
-1. 进入“排班管理 > 预约占用”。
+1. 进入“日常运营 > 排班管理 > 预约占用”。
 2. 选择门店、对象和准确时间范围。
 3. 填写能让下一班员工理解的原因。
 4. 保存后，到“今日预约”确认对应时段不再可约。

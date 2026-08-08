@@ -4,6 +4,7 @@ description: 服务目录、商品目录、库存、履约和售后的总部工�
 manual:
   kind: overview
   roles: [headquarters]
+  entries: [catalog.services.service-overview, catalog.products.product-overview]
 ---
 
 # 商品与服务工作台
@@ -23,6 +24,7 @@ manual:
 ## 任务入口
 
 - [配置服务项目](/catalog/services)
-- [维护商品与库存](/catalog/products#维护商品和-sku)
-- [处理商品订单](/catalog/products#处理商品订单)
-- [处理商品售后](/catalog/products#处理商品售后)
+- [维护商品目录](/catalog/products)
+- [处理库存](/catalog/inventory)
+- [处理商品订单](/catalog/product-orders)
+- [处理商品售后](/catalog/after-sales)

@@ -1,11 +1,13 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { Clock3, Flag, KeyRound, ShieldCheck, TriangleAlert } from 'lucide-vue-next';
+import { Clock3, Flag, KeyRound, MapPinned, ShieldCheck, TriangleAlert } from 'lucide-vue-next';
 import { useData } from 'vitepress';
+import adminContract from '../../data/admin-contract.json';
 
 type ManualMeta = {
     roles?: string[];
     permissions?: string[];
+    entries?: string[];
     kind?: 'task' | 'overview' | 'reference';
     duration?: number;
     result?: string;
@@ -26,6 +28,11 @@ const riskLabels: Record<string, string> = {
     caution: '注意状态与范围',
     critical: '高风险操作',
 };
+
+const entryPaths = new Map(adminContract.entries.map((entry) => [entry.key, entry.path.join(' > ')]));
+const navigationEntries = computed(() =>
+    (meta.value.entries ?? []).map((entry) => entryPaths.get(entry) ?? entry),
+);
 
 // 将岗位代码转换成运营人员可识别的显示名称。
 function roleLabel(role: string): string {
@@ -66,8 +73,14 @@ function roleLabel(role: string): string {
 
         <div v-if="meta.permissions?.length" class="task-meta__permissions">
             <KeyRound aria-hidden="true" />
-            <span>需要权限</span>
+            <span>涉及权限</span>
             <code v-for="permission in meta.permissions" :key="permission">{{ permission }}</code>
+        </div>
+
+        <div v-if="navigationEntries.length" class="task-meta__permissions task-meta__entries">
+            <MapPinned aria-hidden="true" />
+            <span>规范入口</span>
+            <code v-for="entry in navigationEntries" :key="entry">{{ entry }}</code>
         </div>
 
         <p v-if="meta.result" class="task-meta__result">

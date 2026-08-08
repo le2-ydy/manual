@@ -5,6 +5,7 @@ manual:
   kind: task
   roles: [headquarters]
   permissions: [services.read, services.write, services.manage]
+  entries: [catalog.services.service-overview, catalog.services.service-items, catalog.services.techniques, catalog.services.resource-types]
   duration: 8
   result: 服务项目按正确价格、时长、技师能力和资源要求开放预约。
   risk: caution
@@ -16,13 +17,13 @@ manual:
 
 ## 配置关系
 
-<StateFlow :stages="['资源类型', '技法', '服务项目', '可服务技师', '预约时段']" />
+<StateFlow label="服务项目可预约条件" :stages="['资源类型', '技法', '服务项目', '可服务技师', '预约时段']" />
 
 服务项目不是孤立资料。价格、服务时长、缓冲时间、技师能力和资源需求都会参与预约可用时段计算。
 
 ## 新增或编辑服务项目
 
-1. 进入“商品与服务 > 服务管理 > 服务项目”。
+1. 进入“商品与服务 > 服务项目 > 服务项目”。
 2. 填写名称、展示信息和运营状态。
 3. 设置价格、服务时长和前后缓冲时间。
 4. 关联正确技法和需要的资源类型、数量。

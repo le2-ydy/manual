@@ -4,7 +4,8 @@ description: 查询积分、优惠券和卡包，并在授权范围内执行资�
 manual:
   kind: task
   roles: [headquarters]
-  permissions: [member-center.read, member-center.manage-benefits, member-center.manage-templates]
+  permissions: [member-center.read, member-center.manage-benefits]
+  entries: [customer-operations.members.benefits, customer-operations.members.points]
   duration: 5
   result: 会员资产余额与有效期更新，并保留可追溯的调整记录。
   risk: critical
@@ -25,32 +26,21 @@ manual:
 3. 对照订单、活动或客服工单确认差异。
 4. 需要调整时填写明确数量和业务原因，提交后再次核对余额。
 
-## 查询与处理优惠券
-
-- “优惠券模板”决定券的规则、有效期和适用范围；
-- “已发优惠券”是一张已经归属具体会员的券；
-- 停用模板不等于作废所有已发券；
-- 操作单张券前应核对会员、券码、状态与有效期。
-
-## 查询会员卡包
-
-1. 进入“卡包管理 > 会员卡包”，按手机号查找。
-2. 核对卡包模板、剩余次数、有效期和状态。
-3. 需要调整次数时，先确认订单或客服依据。
-4. 填写调整数量和原因；提交后在流水中确认结果。
+<ManualFigure src="/screenshots/customer/member-benefits.jpg" alt="会员权益与积分流水页面" caption="权益与积分调整前应核对会员、业务来源、当前余额和历史流水。" />
 
 ::: danger 资产调整原则
 不要用“先调多、再调回”的方式试错。每一次增加和扣减都会留下独立记录，并可能影响顾客可立即使用的权益。
 :::
 
-## 模板变更前检查
+## 查询权益流水
 
-- 新规则对已发资产是否生效；
-- 适用门店、服务或商品范围是否正确；
-- 有效期是固定日期还是领取后天数；
-- 停用后是否仍允许已领取会员使用；
-- 页面预览与活动方案是否一致。
+1. 进入“客户经营 > 会员管理 > 权益流水”。
+2. 按会员、权益类型和发生时间筛选。
+3. 打开记录核对变更前后数值、来源和操作人员。
+4. 发现差异时沿原业务单追溯，不新增一笔反向调整掩盖问题。
 
 ## 必须记录的信息
 
 资产调整原因应至少包含业务来源、关联单号或工单号、调整依据。避免只写“处理”“测试”或顾客姓名。
+
+下一步：[优惠券管理](/customer-operations/coupons) · [会员卡包](/customer-operations/card-packages)

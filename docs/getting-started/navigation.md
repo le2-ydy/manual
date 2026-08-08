@@ -2,17 +2,11 @@
 title: 导航与查询
 description: 使用工作区导航、门店上下文、筛选和分页查找业务记录。
 manual:
-  kind: task
+  kind: reference
   roles: [headquarters, store]
-  permissions: []
-  duration: 3
-  result: 找到正确门店、日期和状态下的业务记录。
-  risk: normal
 ---
 
 # 导航与查询
-
-<TaskMeta />
 
 ## 使用工作区导航
 

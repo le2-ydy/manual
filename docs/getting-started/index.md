@@ -34,4 +34,5 @@ manual:
 
 - 不清楚入口差异时，查看[岗位与权限](/getting-started/roles)。
 - 需要查找记录时，查看[导航与查询](/getting-started/navigation)。
+- 需要判断当日优先事项时，查看[经营看板与统一待办](/getting-started/dashboards)。
 - 门店当天开始工作时，进入[门店工作台](/store-operations/)。

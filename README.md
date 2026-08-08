@@ -19,6 +19,14 @@ npm run dev
 npm run check
 ```
 
+后台导航或权限变化后，在包含业务后台的工作区中同步契约：
+
+```bash
+npm run sync:admin-contract
+```
+
+默认后台目录为 `../../tenants/demo0/web-laravel`，也可以通过 `ADMIN_APP_ROOT` 指定。独立检出 Manual 仓库时，检查使用已提交的契约快照。
+
 构建产物位于 `docs/.vitepress/dist/`。部署在子路径时通过 `MANUAL_BASE` 指定基础路径：
 
 ```bash
@@ -45,6 +53,7 @@ docker run --rm -p 8080:80 zuyu-admin-manual
 - `manual.kind`：`overview`、`task` 或 `reference`；
 - `manual.roles`：`headquarters`、`store`；
 - 任务页必须提供权限、预计用时、操作结果和风险级别；
+- `manual.entries` 必须引用后台契约中的稳定入口键；
 - 截图必须通过 `ManualFigure` 引用，并填写替代文本和图注；
 - 截图以 `1280×720` 浏览器视口采集，只保留后台主内容区，不包含左侧菜单，并使用完整页面高度；
 - 不在正文或截图中放入真实顾客资料、密码、卡密、会话信息或生产地址。

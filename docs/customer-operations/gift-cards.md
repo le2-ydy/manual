@@ -2,17 +2,12 @@
 title: 礼品卡管理
 description: 区分项目礼卡、电子礼卡和实体礼卡，处理模板、卡片与订单。
 manual:
-  kind: task
+  kind: overview
   roles: [headquarters]
-  permissions: [service-item-gift-cards.read, electronic-gift-cards.read, physical-gift-cards.read]
-  duration: 6
-  result: 在正确的礼卡类型和业务层级完成查询或管理操作。
-  risk: critical
+  entries: [customer-operations.gift-cards.gift-card-overview]
 ---
 
 # 礼品卡管理
-
-<TaskMeta />
 
 ## 先确认礼卡类型
 
@@ -24,38 +19,16 @@ manual:
 
 <ManualFigure src="/screenshots/customer/gift-cards.jpg" alt="礼品卡管理概览页面" caption="先按礼卡类型进入，再区分模板、订单、卡片和物流记录。" />
 
-## 查询一张礼卡
+## 按类型进入
 
-1. 向顾客确认礼卡类型、卡号或订单号。
-2. 进入对应类型的管理入口。
-3. 先查订单，再打开卡片或领取记录。
-4. 核对购买人、领取人、状态、余额或次数、有效期。
-5. 需要处理时记录关联客服工单和原因。
-
-## 电子礼卡
-
-- 模板控制面额、有效期、售卖状态和展示信息；
-- 订单记录购买和支付；
-- 卡片记录实际可分享、领取或使用的资产；
-- 作废与撤销分享是不同动作，必须按当前状态选择。
-
-## 实体礼卡
-
-实体礼卡还包含制卡批次、库存和物流。先确认卡片是否已经售出、绑定或核销，再处理停用、补发或物流异常。
+- [项目礼卡](/customer-operations/gift-cards/service-item)：模板、订单、项目卡和分享领取。
+- [电子礼卡](/customer-operations/gift-cards/electronic)：面额模板、订单、电子卡和分享领取。
+- [实体礼卡](/customer-operations/gift-cards/physical)：模板、制卡批次、卡片、订单和物流。
 
 ::: danger 卡密与敏感信息
 只有具备 `physical-gift-cards.sensitive` 权限的人员才能查看或执行敏感卡片操作。不要在聊天、截图或普通备注中传播完整卡密。
 :::
 
-## 需要的管理权限
+## 先查订单再查资产
 
-| 操作 | 典型权限 |
-| --- | --- |
-| 修改项目礼卡 | `service-item-gift-cards.write` |
-| 上下架或管理项目礼卡 | `service-item-gift-cards.manage` |
-| 修改电子礼卡 | `electronic-gift-cards.write` |
-| 作废、分享等管理动作 | `electronic-gift-cards.manage` |
-| 修改实体礼卡 | `physical-gift-cards.write` |
-| 批次、状态等管理动作 | `physical-gift-cards.manage` |
-
-完整权限见[权限矩阵](/reference/permissions)。
+收到顾客问题时，先确认礼卡类型和订单号，再查看具体卡片或分享记录。订单负责购买与支付，卡片负责余额、次数、领取和使用状态，两者不能互相替代。

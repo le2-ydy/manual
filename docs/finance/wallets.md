@@ -5,6 +5,7 @@ manual:
   kind: task
   roles: [headquarters]
   permissions: [wallets.read, wallets.manage]
+  entries: [finance.wallets.wallet-overview, finance.wallets.wallet-accounts, finance.wallets.wallet-refunds, finance.wallets.wallet-holds, finance.wallets.wallet-ledger]
   duration: 5
   result: 钱包余额变化与充值、退款、冻结或解冻记录一致。
   risk: critical
@@ -16,7 +17,7 @@ manual:
 
 ## 查询账户
 
-1. 进入“资金 > 会员钱包 > 钱包账户”。
+1. 进入“资金管理 > 会员钱包 > 账户与充值”。
 2. 使用完整手机号或会员标识查找。
 3. 核对会员身份、可用余额、冻结余额和账户状态。
 4. 打开余额流水，按时间检查每次变动的业务来源。

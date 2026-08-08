@@ -26,8 +26,8 @@ manual:
     <ManualLink class="task-entry" to="/store-operations/fulfillment" title="接待并完成服务" description="核销或开始服务、收款、完成服务。" />
     <ManualLink class="task-entry" to="/store-operations/scheduling" title="发布本周排班" description="复制、批量设班、检查后发布。" />
     <ManualLink class="task-entry" to="/finance/refunds" title="处理退款" description="审核、跟进渠道结果和恢复失败退款。" />
-    <ManualLink class="task-entry" to="/catalog/products" title="处理商品订单" description="收款、出库、发货、签收和售后。" />
-    <ManualLink class="task-entry" to="/organization/people-and-permissions" title="管理员工权限" description="设置角色、门店范围、状态和密码。" />
+    <ManualLink class="task-entry" to="/catalog/product-orders" title="处理商品订单" description="收款、出库、发货、签收和售后。" />
+    <ManualLink class="task-entry" to="/organization/roles-and-audit" title="管理员工权限" description="设置角色、门店范围、状态和密码。" />
 </div>
 
 ## 业务工作区
@@ -40,6 +40,15 @@ manual:
 | [商品与服务](/catalog/) | 服务目录、商品、库存、订单和售后 | 总部 |
 | [资金管理](/finance/) | 支付退款、支付配置和会员钱包 | 总部 |
 | [组织设置](/organization/) | 门店、员工、技师、角色和审计 | 总部 |
+
+## 新增任务
+
+- [经营看板与统一待办](/getting-started/dashboards)
+- [优惠券与会员卡包](/customer-operations/coupons)
+- [三类礼品卡管理](/customer-operations/gift-cards)
+- [商品库存与售后](/catalog/inventory)
+- [支付配置管理](/finance/payment-configs)
+- [门店、员工、角色与审计](/organization/)
 
 ::: tip 看不到某个入口？
 后台会按账号权限和门店范围隐藏不适用的入口。先查看[岗位与权限](/getting-started/roles)，不要把菜单差异当成系统故障。

@@ -5,6 +5,7 @@ manual:
   kind: task
   roles: [headquarters, store]
   permissions: [bookings.read, bookings.write]
+  entries: [daily-operations.bookings.today, daily-operations.bookings.calendar, daily-operations.bookings.all, daily-operations.bookings.history]
   duration: 4
   result: 预约进入待到店状态，并立即占用所选技师、时段和所需资源容量。
   risk: caution
@@ -36,7 +37,7 @@ manual:
 ## 查找预约
 
 - 当天接待：进入“今日预约”，按时间顺序查看；
-- 按日期查找：进入“日历视图”；
+- 按日期查找：进入“预约日历”；
 - 按手机号、姓名或预约号：进入“全部预约”使用筛选；
 - 查已结束记录：进入“历史预约”；
 - 总部跨店查询：先确认顶部当前门店范围，再执行搜索。

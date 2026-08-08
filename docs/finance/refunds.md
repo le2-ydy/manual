@@ -4,7 +4,8 @@ description: 查询支付流水、发起退款并跟进渠道处理结果。
 manual:
   kind: task
   roles: [headquarters, store]
-  permissions: [payments.read, payments.manage, refunds.write, refunds.manage]
+  permissions: [payments.read, payments.export, refunds.write, refunds.manage]
+  entries: [finance.payments.refunds, finance.payments.transactions]
   duration: 6
   result: 支付或退款在业务订单与渠道侧得到一致、可核对的结果。
   risk: critical
@@ -16,7 +17,7 @@ manual:
 
 ## 查询支付
 
-1. 进入“资金 > 支付与退款 > 支付流水”。
+1. 进入“资金管理 > 支付与退款 > 支付交易”。
 2. 使用业务订单号、支付流水号或顾客信息查询。
 3. 核对金额、支付渠道、渠道流水号、创建时间和当前状态。
 4. 再回到原业务订单，确认两边的金额与状态一致。

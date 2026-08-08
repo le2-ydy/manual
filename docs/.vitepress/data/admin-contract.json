@@ -1,0 +1,664 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "key": "business.business-overview.headquarters",
+      "path": [
+        "经营",
+        "经营总览",
+        "总部经营"
+      ],
+      "permissions": []
+    },
+    {
+      "key": "business.business-overview.store",
+      "path": [
+        "经营",
+        "经营总览",
+        "门店经营"
+      ],
+      "permissions": []
+    },
+    {
+      "key": "business.business-overview.tasks",
+      "path": [
+        "经营",
+        "经营总览",
+        "统一待办"
+      ],
+      "permissions": [
+        "bookings.read",
+        "electronic-gift-cards.read",
+        "payments.read",
+        "physical-gift-cards.read",
+        "product-orders.read",
+        "products.read",
+        "schedules.read",
+        "service-item-gift-cards.read",
+        "wallets.read"
+      ]
+    },
+    {
+      "key": "daily-operations.bookings.today",
+      "path": [
+        "日常运营",
+        "预约管理",
+        "今日预约"
+      ],
+      "permissions": [
+        "bookings.read"
+      ]
+    },
+    {
+      "key": "daily-operations.bookings.calendar",
+      "path": [
+        "日常运营",
+        "预约管理",
+        "预约日历"
+      ],
+      "permissions": [
+        "bookings.read"
+      ]
+    },
+    {
+      "key": "daily-operations.bookings.all",
+      "path": [
+        "日常运营",
+        "预约管理",
+        "全部预约"
+      ],
+      "permissions": [
+        "bookings.read"
+      ]
+    },
+    {
+      "key": "daily-operations.bookings.history",
+      "path": [
+        "日常运营",
+        "预约管理",
+        "历史预约"
+      ],
+      "permissions": [
+        "bookings.read"
+      ]
+    },
+    {
+      "key": "daily-operations.scheduling.schedule-plan",
+      "path": [
+        "日常运营",
+        "排班管理",
+        "排班计划"
+      ],
+      "permissions": [
+        "schedules.read"
+      ]
+    },
+    {
+      "key": "daily-operations.scheduling.schedule-plan.week-schedule",
+      "path": [
+        "日常运营",
+        "排班管理",
+        "排班计划",
+        "周排班"
+      ],
+      "permissions": [
+        "schedules.read"
+      ]
+    },
+    {
+      "key": "daily-operations.scheduling.schedule-plan.shifts",
+      "path": [
+        "日常运营",
+        "排班管理",
+        "排班计划",
+        "班次设置"
+      ],
+      "permissions": [
+        "schedules.read"
+      ]
+    },
+    {
+      "key": "daily-operations.scheduling.resource-capacity",
+      "path": [
+        "日常运营",
+        "排班管理",
+        "资源容量"
+      ],
+      "permissions": [
+        "schedules.read"
+      ]
+    },
+    {
+      "key": "daily-operations.scheduling.resource-capacity.resources",
+      "path": [
+        "日常运营",
+        "排班管理",
+        "资源容量",
+        "资源台账"
+      ],
+      "permissions": [
+        "schedules.read"
+      ]
+    },
+    {
+      "key": "daily-operations.scheduling.resource-capacity.unavailable",
+      "path": [
+        "日常运营",
+        "排班管理",
+        "资源容量",
+        "资源不可用"
+      ],
+      "permissions": [
+        "schedules.read"
+      ]
+    },
+    {
+      "key": "daily-operations.scheduling.staff-approvals",
+      "path": [
+        "日常运营",
+        "排班管理",
+        "人员审批"
+      ],
+      "permissions": [
+        "schedules.read"
+      ]
+    },
+    {
+      "key": "daily-operations.scheduling.staff-approvals.leave",
+      "path": [
+        "日常运营",
+        "排班管理",
+        "人员审批",
+        "请假审批"
+      ],
+      "permissions": [
+        "schedules.read"
+      ]
+    },
+    {
+      "key": "daily-operations.scheduling.staff-approvals.shift-swaps",
+      "path": [
+        "日常运营",
+        "排班管理",
+        "人员审批",
+        "调班审批"
+      ],
+      "permissions": [
+        "schedules.read"
+      ]
+    },
+    {
+      "key": "daily-operations.scheduling.capacity-holds",
+      "path": [
+        "日常运营",
+        "排班管理",
+        "预约占用"
+      ],
+      "permissions": [
+        "schedules.read"
+      ]
+    },
+    {
+      "key": "customer-operations.members.member-list",
+      "path": [
+        "客户经营",
+        "会员管理",
+        "会员列表"
+      ],
+      "permissions": [
+        "member-center.read"
+      ]
+    },
+    {
+      "key": "customer-operations.members.member-levels",
+      "path": [
+        "客户经营",
+        "会员管理",
+        "会员等级"
+      ],
+      "permissions": [
+        "member-center.read"
+      ]
+    },
+    {
+      "key": "customer-operations.members.benefits",
+      "path": [
+        "客户经营",
+        "会员管理",
+        "权益流水"
+      ],
+      "permissions": [
+        "member-center.read"
+      ]
+    },
+    {
+      "key": "customer-operations.members.points",
+      "path": [
+        "客户经营",
+        "会员管理",
+        "积分流水"
+      ],
+      "permissions": [
+        "member-center.read"
+      ]
+    },
+    {
+      "key": "customer-operations.coupons.coupon-templates",
+      "path": [
+        "客户经营",
+        "优惠券管理",
+        "优惠券模板"
+      ],
+      "permissions": [
+        "member-center.read"
+      ]
+    },
+    {
+      "key": "customer-operations.coupons.issued-coupons",
+      "path": [
+        "客户经营",
+        "优惠券管理",
+        "已发优惠券"
+      ],
+      "permissions": [
+        "member-center.read"
+      ]
+    },
+    {
+      "key": "customer-operations.card-packages.card-templates",
+      "path": [
+        "客户经营",
+        "卡包管理",
+        "卡包模板"
+      ],
+      "permissions": [
+        "member-center.read"
+      ]
+    },
+    {
+      "key": "customer-operations.card-packages.member-cards",
+      "path": [
+        "客户经营",
+        "卡包管理",
+        "会员卡包"
+      ],
+      "permissions": [
+        "member-center.read"
+      ]
+    },
+    {
+      "key": "customer-operations.gift-cards.gift-card-overview",
+      "path": [
+        "客户经营",
+        "礼品卡",
+        "概览"
+      ],
+      "permissions": [
+        "electronic-gift-cards.read",
+        "physical-gift-cards.read",
+        "service-item-gift-cards.read"
+      ]
+    },
+    {
+      "key": "customer-operations.gift-cards.service-item-gift-card",
+      "path": [
+        "客户经营",
+        "礼品卡",
+        "项目礼卡"
+      ],
+      "permissions": [
+        "service-item-gift-cards.read",
+        "service-item-gift-cards.write"
+      ]
+    },
+    {
+      "key": "customer-operations.gift-cards.electronic-gift-card",
+      "path": [
+        "客户经营",
+        "礼品卡",
+        "电子礼卡"
+      ],
+      "permissions": [
+        "electronic-gift-cards.read",
+        "electronic-gift-cards.write"
+      ]
+    },
+    {
+      "key": "customer-operations.gift-cards.physical-gift-card",
+      "path": [
+        "客户经营",
+        "礼品卡",
+        "实体礼卡"
+      ],
+      "permissions": [
+        "physical-gift-cards.read",
+        "physical-gift-cards.write"
+      ]
+    },
+    {
+      "key": "catalog.services.service-overview",
+      "path": [
+        "商品与服务",
+        "服务项目",
+        "概览"
+      ],
+      "permissions": [
+        "services.read"
+      ]
+    },
+    {
+      "key": "catalog.services.service-items",
+      "path": [
+        "商品与服务",
+        "服务项目",
+        "服务项目"
+      ],
+      "permissions": [
+        "services.read"
+      ]
+    },
+    {
+      "key": "catalog.services.techniques",
+      "path": [
+        "商品与服务",
+        "服务项目",
+        "技法"
+      ],
+      "permissions": [
+        "services.read"
+      ]
+    },
+    {
+      "key": "catalog.services.resource-types",
+      "path": [
+        "商品与服务",
+        "服务项目",
+        "资源类型"
+      ],
+      "permissions": [
+        "services.read"
+      ]
+    },
+    {
+      "key": "catalog.products.product-overview",
+      "path": [
+        "商品与服务",
+        "商品管理",
+        "概览"
+      ],
+      "permissions": [
+        "product-orders.read",
+        "products.read"
+      ]
+    },
+    {
+      "key": "catalog.products.product-catalog",
+      "path": [
+        "商品与服务",
+        "商品管理",
+        "商品库"
+      ],
+      "permissions": [
+        "products.read"
+      ]
+    },
+    {
+      "key": "catalog.products.product-orders",
+      "path": [
+        "商品与服务",
+        "商品管理",
+        "订单履约"
+      ],
+      "permissions": [
+        "product-orders.read"
+      ]
+    },
+    {
+      "key": "catalog.products.after-sales",
+      "path": [
+        "商品与服务",
+        "商品管理",
+        "售后处理"
+      ],
+      "permissions": [
+        "product-orders.read"
+      ]
+    },
+    {
+      "key": "catalog.products.inventory",
+      "path": [
+        "商品与服务",
+        "商品管理",
+        "库存"
+      ],
+      "permissions": [
+        "products.read"
+      ]
+    },
+    {
+      "key": "finance.payments.payment-overview",
+      "path": [
+        "资金管理",
+        "支付与退款",
+        "概览"
+      ],
+      "permissions": [
+        "payments.read"
+      ]
+    },
+    {
+      "key": "finance.payments.refunds",
+      "path": [
+        "资金管理",
+        "支付与退款",
+        "退款处理"
+      ],
+      "permissions": [
+        "payments.read",
+        "refunds.manage",
+        "refunds.write"
+      ]
+    },
+    {
+      "key": "finance.payments.transactions",
+      "path": [
+        "资金管理",
+        "支付与退款",
+        "支付交易"
+      ],
+      "permissions": [
+        "payments.read"
+      ]
+    },
+    {
+      "key": "finance.payments.payment-config",
+      "path": [
+        "资金管理",
+        "支付与退款",
+        "支付配置"
+      ],
+      "permissions": [
+        "payments.manage",
+        "payments.read"
+      ]
+    },
+    {
+      "key": "finance.wallets.wallet-overview",
+      "path": [
+        "资金管理",
+        "会员钱包",
+        "概览"
+      ],
+      "permissions": [
+        "wallets.read"
+      ]
+    },
+    {
+      "key": "finance.wallets.wallet-accounts",
+      "path": [
+        "资金管理",
+        "会员钱包",
+        "账户与充值"
+      ],
+      "permissions": [
+        "wallets.manage",
+        "wallets.read"
+      ]
+    },
+    {
+      "key": "finance.wallets.wallet-refunds",
+      "path": [
+        "资金管理",
+        "会员钱包",
+        "储值退款"
+      ],
+      "permissions": [
+        "wallets.manage",
+        "wallets.read"
+      ]
+    },
+    {
+      "key": "finance.wallets.wallet-holds",
+      "path": [
+        "资金管理",
+        "会员钱包",
+        "冻结记录"
+      ],
+      "permissions": [
+        "wallets.read"
+      ]
+    },
+    {
+      "key": "finance.wallets.wallet-ledger",
+      "path": [
+        "资金管理",
+        "会员钱包",
+        "资金账本"
+      ],
+      "permissions": [
+        "wallets.read"
+      ]
+    },
+    {
+      "key": "organization-settings.organization.organization-overview",
+      "path": [
+        "组织设置",
+        "组织管理",
+        "概览"
+      ],
+      "permissions": [
+        "employees.read",
+        "stores.read",
+        "technicians.read"
+      ]
+    },
+    {
+      "key": "organization-settings.organization.stores",
+      "path": [
+        "组织设置",
+        "组织管理",
+        "门店"
+      ],
+      "permissions": [
+        "stores.read"
+      ]
+    },
+    {
+      "key": "organization-settings.organization.employees",
+      "path": [
+        "组织设置",
+        "组织管理",
+        "员工"
+      ],
+      "permissions": [
+        "employees.read"
+      ]
+    },
+    {
+      "key": "organization-settings.organization.technicians",
+      "path": [
+        "组织设置",
+        "组织管理",
+        "技师"
+      ],
+      "permissions": [
+        "technicians.read"
+      ]
+    },
+    {
+      "key": "organization-settings.permissions-audit.roles",
+      "path": [
+        "组织设置",
+        "权限与审计",
+        "角色权限"
+      ],
+      "permissions": [
+        "roles.read"
+      ]
+    },
+    {
+      "key": "organization-settings.permissions-audit.audit-events",
+      "path": [
+        "组织设置",
+        "权限与审计",
+        "操作日志"
+      ],
+      "permissions": [
+        "logs.read"
+      ]
+    }
+  ],
+  "permissions": [
+    "bookings.manage",
+    "bookings.read",
+    "bookings.write",
+    "electronic-gift-cards.manage",
+    "electronic-gift-cards.read",
+    "electronic-gift-cards.write",
+    "employees.manage",
+    "employees.read",
+    "employees.write",
+    "logs.export",
+    "logs.read",
+    "member-center.manage-benefits",
+    "member-center.manage-profile",
+    "member-center.manage-templates",
+    "member-center.read",
+    "payments.export",
+    "payments.manage",
+    "payments.read",
+    "physical-gift-cards.manage",
+    "physical-gift-cards.read",
+    "physical-gift-cards.sensitive",
+    "physical-gift-cards.write",
+    "product-after-sales.manage",
+    "product-after-sales.write",
+    "product-orders.manage",
+    "product-orders.read",
+    "product-orders.write",
+    "products.manage",
+    "products.read",
+    "products.write",
+    "refunds.manage",
+    "refunds.write",
+    "roles.read",
+    "roles.write",
+    "schedules.manage",
+    "schedules.read",
+    "schedules.write",
+    "service-item-gift-cards.manage",
+    "service-item-gift-cards.read",
+    "service-item-gift-cards.write",
+    "services.manage",
+    "services.read",
+    "services.write",
+    "stores.read",
+    "stores.write",
+    "technicians.impersonate",
+    "technicians.manage",
+    "technicians.read",
+    "technicians.write",
+    "wallets.manage",
+    "wallets.read"
+  ]
+}

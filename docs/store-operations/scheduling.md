@@ -5,6 +5,7 @@ manual:
   kind: task
   roles: [headquarters, store]
   permissions: [schedules.read, schedules.write, schedules.manage]
+  entries: [daily-operations.scheduling.schedule-plan, daily-operations.scheduling.schedule-plan.week-schedule, daily-operations.scheduling.schedule-plan.shifts, daily-operations.scheduling.staff-approvals, daily-operations.scheduling.staff-approvals.leave, daily-operations.scheduling.staff-approvals.shift-swaps]
   duration: 8
   result: 本周排班正式发布，审批结果同步影响可预约时间。
   risk: caution
@@ -16,7 +17,7 @@ manual:
 
 ## 发布周排班
 
-1. 进入“日常运营 > 排班管理 > 周排班”，选择门店和目标周。
+1. 进入“日常运营 > 排班管理 > 排班计划 > 周排班”，选择门店和目标周。
 2. 需要沿用计划时选择“复制上周”；否则直接勾选技师与日期单元格。
 3. 选择班次后执行“批量设班”。休息日选择单元格后执行“设为休息”。
 4. 检查每位技师每天的班次、跨天时间和休息日。

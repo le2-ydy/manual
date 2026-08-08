@@ -2,46 +2,24 @@
 title: 门店、人员与权限
 description: 维护门店、员工、技师和角色，控制账号可见范围与可执行动作。
 manual:
-  kind: task
+  kind: overview
   roles: [headquarters]
-  permissions: [stores.read, employees.read, technicians.read, roles.read]
-  duration: 10
-  result: 人员拥有完成岗位职责所需的最小权限和正确门店范围。
-  risk: critical
+  entries: [organization-settings.organization.stores, organization-settings.organization.employees, organization-settings.organization.technicians, organization-settings.permissions-audit.roles, organization-settings.permissions-audit.audit-events]
 ---
 
 # 门店、人员与权限
 
-<TaskMeta />
-
 ## 关系顺序
 
-<StateFlow :stages="['门店范围', '员工账号', '技师资料', '角色权限', '登录验证']" />
+<StateFlow label="组织账号与权限配置顺序" :stages="['门店范围', '员工账号', '技师资料', '角色权限', '登录验证']" />
 
 员工账号负责登录和权限，技师资料负责可服务项目、排班和预约。两者可能关联，但不能互相替代。
 
-## 新增或调整员工
+## 按任务进入
 
-1. 进入“组织 > 组织架构 > 员工”。
-2. 填写姓名、手机号、岗位和状态。
-3. 设置允许访问的门店范围。
-4. 分配已有角色，避免直接扩大无关权限。
-5. 保存后使用权限预览或测试账号验证菜单范围。
-
-## 维护技师
-
-1. 进入“技师”，核对关联员工和所属门店。
-2. 配置可提供的技法或服务能力。
-3. 确认状态启用，再到周排班发布班次。
-4. 在创建预约页验证技师是否出现在正确项目和门店下。
-
-## 创建或修改角色
-
-1. 进入“系统与权限 > 角色与权限”。
-2. 先写清角色职责和适用岗位。
-3. 按“查看、编辑、管理、导出、敏感操作”逐级勾选。
-4. 保存后检查角色成员，确认没有超出职责范围。
-5. 使用代表性账号重新登录，验证菜单和具体按钮。
+- [维护门店](/organization/stores)：营业资料、营业时间、状态和图片。
+- [管理员工与技师](/organization/people)：账号、门店范围、角色、服务能力和状态。
+- [角色权限与操作日志](/organization/roles-and-audit)：最小权限配置、验证与审计追溯。
 
 <ManualFigure src="/screenshots/organization/roles.jpg" alt="角色权限配置页面" caption="角色应按岗位职责配置最小权限，并用代表性账号验证实际结果。" />
 
@@ -49,14 +27,14 @@ manual:
 `manage` 通常包含状态切换、审批、代操作或其他高影响动作。只需要维护基本资料时优先授予 `write`，不要因为“省事”直接授予全部权限。
 :::
 
-## 停用与离职
+## 停用与离职顺序
 
 - 先确认账号是否仍有未完成审批、排班或预约；
 - 停用员工登录后，再处理技师状态和未来排班；
 - 不删除或覆盖历史业务记录中的人员信息；
 - 必要时重置密码或解除锁定，并在审计日志确认操作人。
 
-## 验收清单
+## 统一验收清单
 
 - 账号只能看到职责内的菜单；
 - 门店切换器只显示授权门店；

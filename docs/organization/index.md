@@ -4,6 +4,7 @@ description: 门店、员工、技师、角色和操作日志的总部管理入�
 manual:
   kind: overview
   roles: [headquarters]
+  entries: [organization-settings.organization.organization-overview]
 ---
 
 # 组织工作台
@@ -19,6 +20,12 @@ manual:
 3. 新增员工，分配角色和门店范围。
 4. 新增技师，配置服务门店、技法与服务项目。
 5. 通过操作日志核对关键变更。
+
+## 任务入口
+
+- [维护门店](/organization/stores)
+- [管理员工与技师](/organization/people)
+- [配置角色并查询审计](/organization/roles-and-audit)
 
 ## 状态影响
 
